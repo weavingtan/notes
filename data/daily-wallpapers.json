@@ -1,40 +1,40 @@
 {
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-01",
   "scenes": {
     "hero": {
-      "title": "滑移中的斯凯岛",
-      "copyright": "奎雷英，特罗特尼什半岛，斯凯岛，苏格兰 (© Matt Anderson Photography/Getty Images)",
+      "title": "帝企鹅的家园",
+      "copyright": "帝企鹅，毛德皇后地，南极洲 (© Stefan Christmann/Nature Picture Library)",
       "file": "images/daily/hero.webp",
-      "url": "https://cn.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_UHD.jpg",
-      "updatedAt": "2026-11-30"
+      "url": "https://cn.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_UHD.jpg",
+      "updatedAt": "2026-12-01"
     },
     "archive": {
-      "title": "掠过海面",
-      "copyright": "俯瞰挪威特罗姆瑟的索马若伊大桥 (© Roberto Moiola/Sysaworld/Getty Images)",
+      "title": "滑移中的斯凯岛",
+      "copyright": "奎雷英，特罗特尼什半岛，斯凯岛，苏格兰 (© Matt Anderson Photography/Getty Images)",
       "file": "images/daily/archive.webp",
-      "url": "https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_UHD.jpg",
-      "updatedAt": "2026-11-30"
+      "url": "https://cn.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_UHD.jpg",
+      "updatedAt": "2026-12-01"
     },
     "footer": {
-      "title": "灰金交织的峡谷",
-      "copyright": "夕阳下的孤峰，鲍威尔湖脸峡谷，犹他州，美国 (© Jeff Foott/Minden)",
+      "title": "跨越时光的桥梁",
+      "copyright": "捷克布拉格老城区与伏尔塔瓦河 (© Lara_Uhryn/Getty Images)",
       "file": "images/daily/footer.webp",
-      "url": "https://cn.bing.com/th?id=OHR.FaceCanyon_ZH-CN9505064248_UHD.jpg",
-      "updatedAt": "2026-11-30"
+      "url": "https://cn.bing.com/th?id=OHR.VltavaPrague_ZH-CN9898139716_UHD.jpg",
+      "updatedAt": "2026-12-01"
     },
     "about": {
-      "title": "美国西南部的一场雪",
-      "copyright": "日落观景点，布莱斯峡谷国家公园，犹他州 (© Colin D. Young/Alamy)",
+      "title": "彩虹落下的地方",
+      "copyright": "怀卢库河上的彩虹瀑布，希洛市，夏威夷州，美国 (© Peter Unger/Getty Images)",
       "file": "images/daily/about.webp",
-      "url": "https://cn.bing.com/th?id=OHR.SunsetPoint_ZH-CN5737034685_UHD.jpg",
-      "updatedAt": "2026-11-30"
+      "url": "https://cn.bing.com/th?id=OHR.RFHilo_ZH-CN5962114314_UHD.jpg",
+      "updatedAt": "2026-12-01"
     },
     "banner": {
-      "title": "秋日的保护色",
-      "copyright": "红松鼠，凯恩戈姆斯国家公园，苏格兰高地 (© Scotland: The Big Picture/Minden Pictures)",
+      "title": "美国西南部的一场雪",
+      "copyright": "日落观景点，布莱斯峡谷国家公园，犹他州 (© Colin D. Young/Alamy)",
       "file": "images/daily/banner.webp",
-      "url": "https://cn.bing.com/th?id=OHR.CairngormsSquirrel_ZH-CN0941302869_UHD.jpg",
-      "updatedAt": "2026-11-30"
+      "url": "https://cn.bing.com/th?id=OHR.SunsetPoint_ZH-CN5737034685_UHD.jpg",
+      "updatedAt": "2026-12-01"
     }
   }
 }
