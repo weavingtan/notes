@@ -1,40 +1,40 @@
 {
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-02",
   "scenes": {
     "hero": {
-      "title": "帝企鹅的家园",
-      "copyright": "帝企鹅，毛德皇后地，南极洲 (© Stefan Christmann/Nature Picture Library)",
+      "title": "扎根历史",
+      "copyright": "拱门遗迹上的孟加拉榕，伦滕波尔国家公园，印度 (© Vincent Grafhorst/Minden Pictures)",
       "file": "images/daily/hero.webp",
-      "url": "https://cn.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_UHD.jpg",
-      "updatedAt": "2026-12-01"
+      "url": "https://cn.bing.com/th?id=OHR.FicasBenghalensis_ZH-CN3012138144_UHD.jpg",
+      "updatedAt": "2026-12-02"
     },
     "archive": {
-      "title": "滑移中的斯凯岛",
-      "copyright": "奎雷英，特罗特尼什半岛，斯凯岛，苏格兰 (© Matt Anderson Photography/Getty Images)",
+      "title": "瓦莱塔的黎明",
+      "copyright": "瓦莱塔历史名城，马耳他 (© RudyBalasko/Getty Images)",
       "file": "images/daily/archive.webp",
-      "url": "https://cn.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_UHD.jpg",
-      "updatedAt": "2026-12-01"
+      "url": "https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_UHD.jpg",
+      "updatedAt": "2026-12-02"
     },
     "footer": {
-      "title": "跨越时光的桥梁",
-      "copyright": "捷克布拉格老城区与伏尔塔瓦河 (© Lara_Uhryn/Getty Images)",
+      "title": "滑移中的斯凯岛",
+      "copyright": "奎雷英，特罗特尼什半岛，斯凯岛，苏格兰 (© Matt Anderson Photography/Getty Images)",
       "file": "images/daily/footer.webp",
-      "url": "https://cn.bing.com/th?id=OHR.VltavaPrague_ZH-CN9898139716_UHD.jpg",
-      "updatedAt": "2026-12-01"
+      "url": "https://cn.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_UHD.jpg",
+      "updatedAt": "2026-12-02"
     },
     "about": {
-      "title": "彩虹落下的地方",
-      "copyright": "怀卢库河上的彩虹瀑布，希洛市，夏威夷州，美国 (© Peter Unger/Getty Images)",
+      "title": "跨越时光的桥梁",
+      "copyright": "捷克布拉格老城区与伏尔塔瓦河 (© Lara_Uhryn/Getty Images)",
       "file": "images/daily/about.webp",
-      "url": "https://cn.bing.com/th?id=OHR.RFHilo_ZH-CN5962114314_UHD.jpg",
-      "updatedAt": "2026-12-01"
+      "url": "https://cn.bing.com/th?id=OHR.VltavaPrague_ZH-CN9898139716_UHD.jpg",
+      "updatedAt": "2026-12-02"
     },
     "banner": {
-      "title": "美国西南部的一场雪",
-      "copyright": "日落观景点，布莱斯峡谷国家公园，犹他州 (© Colin D. Young/Alamy)",
+      "title": "灰金交织的峡谷",
+      "copyright": "夕阳下的孤峰，鲍威尔湖脸峡谷，犹他州，美国 (© Jeff Foott/Minden)",
       "file": "images/daily/banner.webp",
-      "url": "https://cn.bing.com/th?id=OHR.SunsetPoint_ZH-CN5737034685_UHD.jpg",
-      "updatedAt": "2026-12-01"
+      "url": "https://cn.bing.com/th?id=OHR.FaceCanyon_ZH-CN9505064248_UHD.jpg",
+      "updatedAt": "2026-12-02"
     }
   }
 }
