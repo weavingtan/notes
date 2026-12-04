@@ -1,40 +1,40 @@
 {
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-04",
   "scenes": {
     "hero": {
       "title": "让野外的斑点身影长存",
       "copyright": "雌猎豹与幼崽，桑布鲁地区，肯尼亚 (© Andy Rouse/Nature Picture Library)",
       "file": "images/daily/hero.webp",
       "url": "https://cn.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_UHD.jpg",
-      "updatedAt": "2026-12-03"
+      "updatedAt": "2026-12-04"
     },
     "archive": {
       "title": "扎根历史",
       "copyright": "拱门遗迹上的孟加拉榕，伦滕波尔国家公园，印度 (© Vincent Grafhorst/Minden Pictures)",
       "file": "images/daily/archive.webp",
       "url": "https://cn.bing.com/th?id=OHR.FicasBenghalensis_ZH-CN3012138144_UHD.jpg",
-      "updatedAt": "2026-12-03"
+      "updatedAt": "2026-12-04"
     },
     "footer": {
       "title": "帝企鹅的家园",
       "copyright": "帝企鹅，毛德皇后地，南极洲 (© Stefan Christmann/Nature Picture Library)",
       "file": "images/daily/footer.webp",
       "url": "https://cn.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_UHD.jpg",
-      "updatedAt": "2026-12-03"
+      "updatedAt": "2026-12-04"
     },
     "about": {
       "title": "掠过海面",
       "copyright": "俯瞰挪威特罗姆瑟的索马若伊大桥 (© Roberto Moiola/Sysaworld/Getty Images)",
       "file": "images/daily/about.webp",
       "url": "https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_UHD.jpg",
-      "updatedAt": "2026-12-03"
+      "updatedAt": "2026-12-04"
     },
     "banner": {
       "title": "跨越时光的桥梁",
       "copyright": "捷克布拉格老城区与伏尔塔瓦河 (© Lara_Uhryn/Getty Images)",
       "file": "images/daily/banner.webp",
       "url": "https://cn.bing.com/th?id=OHR.VltavaPrague_ZH-CN9898139716_UHD.jpg",
-      "updatedAt": "2026-12-03"
+      "updatedAt": "2026-12-04"
     }
   }
 }
