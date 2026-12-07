@@ -11,7 +11,7 @@
   "songId": 1973665667,
   "link": "https://music.163.com/#/song?id=1973665667",
   "vibe": "网易云音乐 · 每日精选",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "tracks": [
     {
       "id": 1973665667,
@@ -32,13 +32,13 @@
       "link": "https://music.163.com/#/song?id=2741144144"
     },
     {
-      "id": 1842728629,
-      "title": "如果呢",
-      "artist": "郑润泽",
-      "album": "如果呢",
-      "jacket": "https://p2.music.126.net/-xMsNLpquZTmMZlIztTgHg==/109951165953469081.jpg",
-      "audioUrl": "https://music.163.com/song/media/outer/url?id=1842728629.mp3",
-      "link": "https://music.163.com/#/song?id=1842728629"
+      "id": 1456890009,
+      "title": "罗生门（Follow）",
+      "artist": "梨冻紧 / Wiz_H张子豪",
+      "album": "罗生门（Follow）",
+      "jacket": "https://p2.music.126.net/yN1ke1xYMJ718FiHaDWtYQ==/109951165076380471.jpg",
+      "audioUrl": "https://music.163.com/song/media/outer/url?id=1456890009.mp3",
+      "link": "https://music.163.com/#/song?id=1456890009"
     },
     {
       "id": 287398,
@@ -50,33 +50,6 @@
       "link": "https://music.163.com/#/song?id=287398"
     },
     {
-      "id": 167691,
-      "title": "天龙八部之宿敌",
-      "artist": "许嵩",
-      "album": "天龙八部之宿敌",
-      "jacket": "https://p2.music.126.net/Ezo6K3rPFowvnkDtxf-w6Q==/109951172321459335.jpg",
-      "audioUrl": "https://music.163.com/song/media/outer/url?id=167691.mp3",
-      "link": "https://music.163.com/#/song?id=167691"
-    },
-    {
-      "id": 1827600686,
-      "title": "还是会想你",
-      "artist": "林达浪 / h3R3",
-      "album": "还是会想你",
-      "jacket": "https://p2.music.126.net/9FhSEQtMhP-JP3_U84YfWQ==/109951165798773745.jpg",
-      "audioUrl": "https://music.163.com/song/media/outer/url?id=1827600686.mp3",
-      "link": "https://music.163.com/#/song?id=1827600686"
-    },
-    {
-      "id": 2755710644,
-      "title": "左转灯 (1000 Times +1)",
-      "artist": "派伟俊 / mac ova seas",
-      "album": "左转灯 (1000 Times +1)",
-      "jacket": "https://p2.music.126.net/ODlrxB8b_86bDZTuCXGK1w==/109951172153456358.jpg",
-      "audioUrl": "https://music.163.com/song/media/outer/url?id=2755710644.mp3",
-      "link": "https://music.163.com/#/song?id=2755710644"
-    },
-    {
       "id": 2041026502,
       "title": "愿与愁",
       "artist": "林俊杰",
@@ -86,22 +59,49 @@
       "link": "https://music.163.com/#/song?id=2041026502"
     },
     {
-      "id": 1456890009,
-      "title": "罗生门（Follow）",
-      "artist": "梨冻紧 / Wiz_H张子豪",
-      "album": "罗生门（Follow）",
-      "jacket": "https://p2.music.126.net/yN1ke1xYMJ718FiHaDWtYQ==/109951165076380471.jpg",
-      "audioUrl": "https://music.163.com/song/media/outer/url?id=1456890009.mp3",
-      "link": "https://music.163.com/#/song?id=1456890009"
+      "id": 3453304463,
+      "title": "降温",
+      "artist": "Zzh",
+      "album": "降温",
+      "jacket": "https://p2.music.126.net/pbHcu5WSuWqOYOMdpkKaPg==/109951174163337450.jpg",
+      "audioUrl": "https://music.163.com/song/media/outer/url?id=3453304463.mp3",
+      "link": "https://music.163.com/#/song?id=3453304463"
     },
     {
-      "id": 1379918404,
-      "title": "time machine (feat. aren park)",
-      "artist": "mj apanay / aren park",
-      "album": "seen 11:23 pm",
-      "jacket": "https://p2.music.126.net/b15pmn1qj28nyam8DdcCHA==/109951167480966719.jpg",
-      "audioUrl": "https://music.163.com/song/media/outer/url?id=1379918404.mp3",
-      "link": "https://music.163.com/#/song?id=1379918404"
+      "id": 167691,
+      "title": "天龙八部之宿敌",
+      "artist": "许嵩",
+      "album": "天龙八部之宿敌",
+      "jacket": "https://p2.music.126.net/Ezo6K3rPFowvnkDtxf-w6Q==/109951172321459335.jpg",
+      "audioUrl": "https://music.163.com/song/media/outer/url?id=167691.mp3",
+      "link": "https://music.163.com/#/song?id=167691"
+    },
+    {
+      "id": 3462903358,
+      "title": "成全",
+      "artist": "江辰",
+      "album": "成全",
+      "jacket": "https://p2.music.126.net/KEyTobXu64eE_5XKe1Wtsw==/109951174306188045.jpg",
+      "audioUrl": "https://music.163.com/song/media/outer/url?id=3462903358.mp3",
+      "link": "https://music.163.com/#/song?id=3462903358"
+    },
+    {
+      "id": 2163210456,
+      "title": "两 难",
+      "artist": "加木",
+      "album": "两 难",
+      "jacket": "https://p2.music.126.net/Qvenb5t_hL37b7hRfscjaw==/109951169686160429.jpg",
+      "audioUrl": "https://music.163.com/song/media/outer/url?id=2163210456.mp3",
+      "link": "https://music.163.com/#/song?id=2163210456"
+    },
+    {
+      "id": 1842728629,
+      "title": "如果呢",
+      "artist": "郑润泽",
+      "album": "如果呢",
+      "jacket": "https://p2.music.126.net/-xMsNLpquZTmMZlIztTgHg==/109951165953469081.jpg",
+      "audioUrl": "https://music.163.com/song/media/outer/url?id=1842728629.mp3",
+      "link": "https://music.163.com/#/song?id=1842728629"
     }
   ]
 }
