@@ -1,40 +1,40 @@
 {
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-09",
   "scenes": {
     "hero": {
-      "title": "北极光之舞",
-      "copyright": "北极光下白雪覆盖的森林，莱维，拉普兰，芬兰 (© Roberto Moiola/Getty Images)",
+      "title": "历史的金色光芒",
+      "copyright": "阿波罗神庙，锡德古城，安塔利亚，土耳其 (© ozgurdonmaz/Getty Images)",
       "file": "images/daily/hero.webp",
-      "url": "https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_UHD.jpg",
-      "updatedAt": "2026-12-08"
+      "url": "https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_UHD.jpg",
+      "updatedAt": "2026-12-09"
     },
     "archive": {
-      "title": "冬日的静谧雪境",
-      "copyright": "喀纳斯冬日雪景，新疆，中国 (© HuanPhoto/Shutterstock)",
+      "title": "北极光之舞",
+      "copyright": "北极光下白雪覆盖的森林，莱维，拉普兰，芬兰 (© Roberto Moiola/Getty Images)",
       "file": "images/daily/archive.webp",
-      "url": "https://cn.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_UHD.jpg",
-      "updatedAt": "2026-12-08"
+      "url": "https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_UHD.jpg",
+      "updatedAt": "2026-12-09"
     },
     "footer": {
-      "title": "水岸边的生命",
-      "copyright": "鲍曼海滩红树林运河，萨尼贝尔岛，佛罗里达州，美国 (© Diana Robinson Photography/Getty Images)",
+      "title": "童话般的全景",
+      "copyright": "俯瞰多瑙河的渔人堡，布达佩斯，匈牙利 (© ZoltanGabor/Getty Images)",
       "file": "images/daily/footer.webp",
-      "url": "https://cn.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_UHD.jpg",
-      "updatedAt": "2026-12-08"
+      "url": "https://cn.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_UHD.jpg",
+      "updatedAt": "2026-12-09"
     },
     "about": {
-      "title": "扎根历史",
-      "copyright": "拱门遗迹上的孟加拉榕，伦滕波尔国家公园，印度 (© Vincent Grafhorst/Minden Pictures)",
+      "title": "让野外的斑点身影长存",
+      "copyright": "雌猎豹与幼崽，桑布鲁地区，肯尼亚 (© Andy Rouse/Nature Picture Library)",
       "file": "images/daily/about.webp",
-      "url": "https://cn.bing.com/th?id=OHR.FicasBenghalensis_ZH-CN3012138144_UHD.jpg",
-      "updatedAt": "2026-12-08"
+      "url": "https://cn.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_UHD.jpg",
+      "updatedAt": "2026-12-09"
     },
     "banner": {
-      "title": "瓦莱塔的黎明",
-      "copyright": "瓦莱塔历史名城，马耳他 (© RudyBalasko/Getty Images)",
+      "title": "扎根历史",
+      "copyright": "拱门遗迹上的孟加拉榕，伦滕波尔国家公园，印度 (© Vincent Grafhorst/Minden Pictures)",
       "file": "images/daily/banner.webp",
-      "url": "https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_UHD.jpg",
-      "updatedAt": "2026-12-08"
+      "url": "https://cn.bing.com/th?id=OHR.FicasBenghalensis_ZH-CN3012138144_UHD.jpg",
+      "updatedAt": "2026-12-09"
     }
   }
 }
