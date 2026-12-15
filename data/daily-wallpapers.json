@@ -1,40 +1,33 @@
 {
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-15",
   "scenes": {
     "hero": {
-      "title": "观鸟爱好者，集合！",
-      "copyright": "暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国 (© Marie Read/Minden Pictures)",
+      "title": "白雪与山辉",
+      "copyright": "日出时的云杉林与群山，波克卢卡，斯洛文尼亚 (© 24K-Production/Alamy)",
       "file": "images/daily/hero.webp",
-      "url": "https://cn.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_UHD.jpg",
-      "updatedAt": "2026-12-14"
-    },
-    "archive": {
-      "title": "身形虽小，强健坚韧",
-      "copyright": "夕阳下的冰岛马 (© Jude Limage/Getty Images)",
-      "file": "images/daily/archive.webp",
-      "url": "https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_UHD.jpg",
-      "updatedAt": "2026-12-14"
+      "url": "https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_UHD.jpg",
+      "updatedAt": "2026-12-15"
     },
     "footer": {
-      "title": "礼赞大自然的巨人",
-      "copyright": "喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度 (© anand purohit/Getty Images)",
+      "title": "身形虽小，强健坚韧",
+      "copyright": "夕阳下的冰岛马 (© Jude Limage/Getty Images)",
       "file": "images/daily/footer.webp",
-      "url": "https://cn.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_UHD.jpg",
-      "updatedAt": "2026-12-14"
+      "url": "https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_UHD.jpg",
+      "updatedAt": "2026-12-15"
     },
     "about": {
-      "title": "历史的金色光芒",
-      "copyright": "阿波罗神庙，锡德古城，安塔利亚，土耳其 (© ozgurdonmaz/Getty Images)",
+      "title": "礼赞大自然的巨人",
+      "copyright": "喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度 (© anand purohit/Getty Images)",
       "file": "images/daily/about.webp",
-      "url": "https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_UHD.jpg",
-      "updatedAt": "2026-12-14"
+      "url": "https://cn.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_UHD.jpg",
+      "updatedAt": "2026-12-15"
     },
     "banner": {
-      "title": "北极光之舞",
-      "copyright": "北极光下白雪覆盖的森林，莱维，拉普兰，芬兰 (© Roberto Moiola/Getty Images)",
+      "title": "荒野的呼吸",
+      "copyright": "黎明时分的黇鹿，柴郡，英格兰 (© Ben Hall/Nature Picture Library)",
       "file": "images/daily/banner.webp",
-      "url": "https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_UHD.jpg",
-      "updatedAt": "2026-12-14"
+      "url": "https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_UHD.jpg",
+      "updatedAt": "2026-12-15"
     }
   }
 }
