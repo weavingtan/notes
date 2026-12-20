@@ -1,40 +1,40 @@
 {
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-20",
   "scenes": {
     "hero": {
-      "title": "黑白相映的冬天",
-      "copyright": "两只正在爬树的大熊猫，四川省，中国 (© Juan Carlos Munoz/Minden)",
+      "title": "温暖极夜",
+      "copyright": "哈姆诺伊上空的北极光，挪威 (© Piotr Krzeslak/Shutterstock)",
       "file": "images/daily/hero.webp",
-      "url": "https://cn.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_UHD.jpg",
-      "updatedAt": "2026-12-19"
+      "url": "https://cn.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_UHD.jpg",
+      "updatedAt": "2026-12-20"
     },
     "archive": {
-      "title": "灵感闪耀的光芒",
-      "copyright": "韦内雷港，拉斯佩齐亚，意大利 (© Sean Pavone/Getty Images)",
+      "title": "黑白相映的冬天",
+      "copyright": "两只正在爬树的大熊猫，四川省，中国 (© Juan Carlos Munoz/Minden)",
       "file": "images/daily/archive.webp",
-      "url": "https://cn.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_UHD.jpg",
-      "updatedAt": "2026-12-19"
+      "url": "https://cn.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_UHD.jpg",
+      "updatedAt": "2026-12-20"
     },
     "footer": {
-      "title": "白雪与山辉",
-      "copyright": "日出时的云杉林与群山，波克卢卡，斯洛文尼亚 (© 24K-Production/Alamy)",
+      "title": "沿途皆是风景",
+      "copyright": "第一只见川桥梁，福岛县，日本 (© iStock/Getty Images Plus)",
       "file": "images/daily/footer.webp",
-      "url": "https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_UHD.jpg",
-      "updatedAt": "2026-12-19"
+      "url": "https://cn.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_UHD.jpg",
+      "updatedAt": "2026-12-20"
     },
     "about": {
-      "title": "观鸟爱好者，集合！",
-      "copyright": "暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国 (© Marie Read/Minden Pictures)",
+      "title": "黑森林中的璀璨灯火",
+      "copyright": "圣诞集市，拉芬纳峡谷，黑森林，德国 (© Arnulf Hettrich/Getty Images)",
       "file": "images/daily/about.webp",
-      "url": "https://cn.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_UHD.jpg",
-      "updatedAt": "2026-12-19"
+      "url": "https://cn.bing.com/th?id=OHR.BlackForest_ZH-CN0985743298_UHD.jpg",
+      "updatedAt": "2026-12-20"
     },
     "banner": {
-      "title": "身形虽小，强健坚韧",
-      "copyright": "夕阳下的冰岛马 (© Jude Limage/Getty Images)",
+      "title": "观鸟爱好者，集合！",
+      "copyright": "暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国 (© Marie Read/Minden Pictures)",
       "file": "images/daily/banner.webp",
-      "url": "https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_UHD.jpg",
-      "updatedAt": "2026-12-19"
+      "url": "https://cn.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_UHD.jpg",
+      "updatedAt": "2026-12-20"
     }
   }
 }
