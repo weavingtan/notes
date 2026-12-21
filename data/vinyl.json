@@ -11,7 +11,7 @@
   "songId": 2163210456,
   "link": "https://music.163.com/#/song?id=2163210456",
   "vibe": "网易云音乐 · 每日精选",
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-21",
   "tracks": [
     {
       "id": 2163210456,
@@ -32,13 +32,13 @@
       "link": "https://music.163.com/#/song?id=2729390570"
     },
     {
-      "id": 1456890009,
-      "title": "罗生门（Follow）",
-      "artist": "梨冻紧 / Wiz_H张子豪",
-      "album": "罗生门（Follow）",
-      "jacket": "https://p2.music.126.net/yN1ke1xYMJ718FiHaDWtYQ==/109951165076380471.jpg",
-      "audioUrl": "https://music.163.com/song/media/outer/url?id=1456890009.mp3",
-      "link": "https://music.163.com/#/song?id=1456890009"
+      "id": 1827600686,
+      "title": "还是会想你",
+      "artist": "林达浪 / h3R3",
+      "album": "还是会想你",
+      "jacket": "https://p2.music.126.net/9FhSEQtMhP-JP3_U84YfWQ==/109951165798773745.jpg",
+      "audioUrl": "https://music.163.com/song/media/outer/url?id=1827600686.mp3",
+      "link": "https://music.163.com/#/song?id=1827600686"
     },
     {
       "id": 1973665667,
@@ -59,13 +59,13 @@
       "link": "https://music.163.com/#/song?id=3462903358"
     },
     {
-      "id": 1918576268,
-      "title": "红",
-      "artist": "罗言",
-      "album": "When the world is came，take it！",
-      "jacket": "https://p2.music.126.net/G-inyKjA-jO5MuOuV3g7Pg==/109951167027986653.jpg",
-      "audioUrl": "https://music.163.com/song/media/outer/url?id=1918576268.mp3",
-      "link": "https://music.163.com/#/song?id=1918576268"
+      "id": 2018733994,
+      "title": "遐想",
+      "artist": "郑润泽",
+      "album": "梦游",
+      "jacket": "https://p2.music.126.net/Ws93IUrJGR_lK-QEsdKTWw==/109951168408373477.jpg",
+      "audioUrl": "https://music.163.com/song/media/outer/url?id=2018733994.mp3",
+      "link": "https://music.163.com/#/song?id=2018733994"
     },
     {
       "id": 2041026502,
@@ -77,29 +77,29 @@
       "link": "https://music.163.com/#/song?id=2041026502"
     },
     {
-      "id": 2741144144,
-      "title": "99",
-      "artist": "TizzyT",
-      "album": "99",
-      "jacket": "https://p2.music.126.net/D-kiZM7mbHrqdB6X8Yoi8Q==/109951171947326885.jpg",
-      "audioUrl": "https://music.163.com/song/media/outer/url?id=2741144144.mp3",
-      "link": "https://music.163.com/#/song?id=2741144144"
-    },
-    {
       "id": 287398,
       "title": "我不难过",
       "artist": "孙燕姿",
       "album": "未完成",
-      "jacket": "https://p2.music.126.net/Pzxy6py26NgNmhJjYMf2RQ==/109951169724216323.jpg",
+      "jacket": "https://p1.music.126.net/Pzxy6py26NgNmhJjYMf2RQ==/109951169724216323.jpg",
       "audioUrl": "https://music.163.com/song/media/outer/url?id=287398.mp3",
       "link": "https://music.163.com/#/song?id=287398"
+    },
+    {
+      "id": 2741144144,
+      "title": "99",
+      "artist": "TizzyT",
+      "album": "99",
+      "jacket": "https://p1.music.126.net/D-kiZM7mbHrqdB6X8Yoi8Q==/109951171947326885.jpg",
+      "audioUrl": "https://music.163.com/song/media/outer/url?id=2741144144.mp3",
+      "link": "https://music.163.com/#/song?id=2741144144"
     },
     {
       "id": 167691,
       "title": "天龙八部之宿敌",
       "artist": "许嵩",
       "album": "天龙八部之宿敌",
-      "jacket": "https://p2.music.126.net/Ezo6K3rPFowvnkDtxf-w6Q==/109951172321459335.jpg",
+      "jacket": "https://p1.music.126.net/Ezo6K3rPFowvnkDtxf-w6Q==/109951172321459335.jpg",
       "audioUrl": "https://music.163.com/song/media/outer/url?id=167691.mp3",
       "link": "https://music.163.com/#/song?id=167691"
     }
