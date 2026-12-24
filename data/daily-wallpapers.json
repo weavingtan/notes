@@ -1,40 +1,40 @@
 {
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "scenes": {
     "hero": {
-      "title": "披上璀璨灯饰",
-      "copyright": "穹顶餐厅，爱丁堡，苏格兰 (© Chris Mitchell Photography/Getty Images)",
+      "title": "圣诞节前夜",
+      "copyright": "圣诞集市上的雪花球，萨尔茨堡，奥地利 (© George Pachantouris/Getty Images)",
       "file": "images/daily/hero.webp",
-      "url": "https://cn.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_UHD.jpg",
-      "updatedAt": "2026-12-23"
+      "url": "https://cn.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_UHD.jpg",
+      "updatedAt": "2026-12-24"
     },
     "archive": {
-      "title": "最长之夜的金色光芒",
-      "copyright": "七孔桥，昆明湖，颐和园，北京，中国 (© bingdian/Getty Images)",
+      "title": "披上璀璨灯饰",
+      "copyright": "穹顶餐厅，爱丁堡，苏格兰 (© Chris Mitchell Photography/Getty Images)",
       "file": "images/daily/archive.webp",
-      "url": "https://cn.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_UHD.jpg",
-      "updatedAt": "2026-12-23"
+      "url": "https://cn.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_UHD.jpg",
+      "updatedAt": "2026-12-24"
     },
     "footer": {
-      "title": "温暖极夜",
-      "copyright": "哈姆诺伊上空的北极光，挪威 (© Piotr Krzeslak/Shutterstock)",
+      "title": "班夫的美景",
+      "copyright": "梦莲湖，班夫国家公园，加拿大 (© sara_winter/Getty Images)",
       "file": "images/daily/footer.webp",
-      "url": "https://cn.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_UHD.jpg",
-      "updatedAt": "2026-12-23"
+      "url": "https://cn.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_UHD.jpg",
+      "updatedAt": "2026-12-24"
     },
     "about": {
-      "title": "灵感闪耀的光芒",
-      "copyright": "韦内雷港，拉斯佩齐亚，意大利 (© Sean Pavone/Getty Images)",
+      "title": "黑白相映的冬天",
+      "copyright": "两只正在爬树的大熊猫，四川省，中国 (© Juan Carlos Munoz/Minden)",
       "file": "images/daily/about.webp",
-      "url": "https://cn.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_UHD.jpg",
-      "updatedAt": "2026-12-23"
+      "url": "https://cn.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_UHD.jpg",
+      "updatedAt": "2026-12-24"
     },
     "banner": {
-      "title": "沿途皆是风景",
-      "copyright": "第一只见川桥梁，福岛县，日本 (© iStock/Getty Images Plus)",
+      "title": "灵感闪耀的光芒",
+      "copyright": "韦内雷港，拉斯佩齐亚，意大利 (© Sean Pavone/Getty Images)",
       "file": "images/daily/banner.webp",
-      "url": "https://cn.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_UHD.jpg",
-      "updatedAt": "2026-12-23"
+      "url": "https://cn.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_UHD.jpg",
+      "updatedAt": "2026-12-24"
     }
   }
 }
