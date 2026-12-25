@@ -11,7 +11,7 @@
   "songId": 2163210456,
   "link": "https://music.163.com/#/song?id=2163210456",
   "vibe": "网易云音乐 · 每日精选",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-25",
   "tracks": [
     {
       "id": 2163210456,
@@ -59,22 +59,13 @@
       "link": "https://music.163.com/#/song?id=1973665667"
     },
     {
-      "id": 1391891631,
-      "title": "嗜好",
-      "artist": "颜人中",
-      "album": "嗜好",
-      "jacket": "https://p2.music.126.net/J6HaJjtgv-yVVjyUm-h-AA==/109951164373633387.jpg",
-      "audioUrl": "https://music.163.com/song/media/outer/url?id=1391891631.mp3",
-      "link": "https://music.163.com/#/song?id=1391891631"
-    },
-    {
-      "id": 66285,
-      "title": "葡萄成熟时",
-      "artist": "陈奕迅",
-      "album": "U87",
-      "jacket": "https://p2.music.126.net/UukiNR8lg1HCRfRWWX9yLw==/109951174436590218.jpg",
-      "audioUrl": "https://music.163.com/song/media/outer/url?id=66285.mp3",
-      "link": "https://music.163.com/#/song?id=66285"
+      "id": 3474556028,
+      "title": "年上男",
+      "artist": "迪诺哥",
+      "album": "我是凡凡呀",
+      "jacket": "https://p2.music.126.net/IU7fE03EKL6Ea-wnJvHCag==/109951174512574165.jpg",
+      "audioUrl": "https://music.163.com/song/media/outer/url?id=3474556028.mp3",
+      "link": "https://music.163.com/#/song?id=3474556028"
     },
     {
       "id": 2041026502,
@@ -95,13 +86,22 @@
       "link": "https://music.163.com/#/song?id=287398"
     },
     {
-      "id": 3459498739,
-      "title": "小熊",
-      "artist": "金志文",
-      "album": "男人局",
-      "jacket": "https://p1.music.126.net/oVzAwLO_rt1dpg0PVJGeKg==/109951174257598135.jpg",
-      "audioUrl": "https://music.163.com/song/media/outer/url?id=3459498739.mp3",
-      "link": "https://music.163.com/#/song?id=3459498739"
+      "id": 2741144144,
+      "title": "99",
+      "artist": "TizzyT",
+      "album": "99",
+      "jacket": "https://p2.music.126.net/D-kiZM7mbHrqdB6X8Yoi8Q==/109951171947326885.jpg",
+      "audioUrl": "https://music.163.com/song/media/outer/url?id=2741144144.mp3",
+      "link": "https://music.163.com/#/song?id=2741144144"
+    },
+    {
+      "id": 2755710644,
+      "title": "左转灯 (1000 Times +1)",
+      "artist": "派伟俊 / mac ova seas",
+      "album": "左转灯 (1000 Times +1)",
+      "jacket": "https://p2.music.126.net/ODlrxB8b_86bDZTuCXGK1w==/109951172153456358.jpg",
+      "audioUrl": "https://music.163.com/song/media/outer/url?id=2755710644.mp3",
+      "link": "https://music.163.com/#/song?id=2755710644"
     }
   ]
 }
