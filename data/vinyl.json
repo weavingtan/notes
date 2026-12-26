@@ -11,7 +11,7 @@
   "songId": 2163210456,
   "link": "https://music.163.com/#/song?id=2163210456",
   "vibe": "网易云音乐 · 每日精选",
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "tracks": [
     {
       "id": 2163210456,
@@ -32,13 +32,13 @@
       "link": "https://music.163.com/#/song?id=2729390570"
     },
     {
-      "id": 1303464858,
-      "title": "于是",
-      "artist": "郑润泽",
-      "album": "于是",
-      "jacket": "https://p2.music.126.net/PEGvmO3OqgGOkx4m9qxAJA==/109951163478499713.jpg",
-      "audioUrl": "https://music.163.com/song/media/outer/url?id=1303464858.mp3",
-      "link": "https://music.163.com/#/song?id=1303464858"
+      "id": 1851652156,
+      "title": "忘不掉的你",
+      "artist": "h3R3",
+      "album": "忘不掉的你",
+      "jacket": "https://p2.music.126.net/4BCskpY6Rmm-QReHnY8W6Q==/109951166071009318.jpg",
+      "audioUrl": "https://music.163.com/song/media/outer/url?id=1851652156.mp3",
+      "link": "https://music.163.com/#/song?id=1851652156"
     },
     {
       "id": 3462903358,
@@ -59,13 +59,13 @@
       "link": "https://music.163.com/#/song?id=1973665667"
     },
     {
-      "id": 3474556028,
-      "title": "年上男",
-      "artist": "迪诺哥",
-      "album": "我是凡凡呀",
-      "jacket": "https://p2.music.126.net/IU7fE03EKL6Ea-wnJvHCag==/109951174512574165.jpg",
-      "audioUrl": "https://music.163.com/song/media/outer/url?id=3474556028.mp3",
-      "link": "https://music.163.com/#/song?id=3474556028"
+      "id": 1842728629,
+      "title": "如果呢",
+      "artist": "郑润泽",
+      "album": "如果呢",
+      "jacket": "https://p2.music.126.net/-xMsNLpquZTmMZlIztTgHg==/109951165953469081.jpg",
+      "audioUrl": "https://music.163.com/song/media/outer/url?id=1842728629.mp3",
+      "link": "https://music.163.com/#/song?id=1842728629"
     },
     {
       "id": 2041026502,
@@ -77,15 +77,6 @@
       "link": "https://music.163.com/#/song?id=2041026502"
     },
     {
-      "id": 287398,
-      "title": "我不难过",
-      "artist": "孙燕姿",
-      "album": "未完成",
-      "jacket": "https://p2.music.126.net/Pzxy6py26NgNmhJjYMf2RQ==/109951169724216323.jpg",
-      "audioUrl": "https://music.163.com/song/media/outer/url?id=287398.mp3",
-      "link": "https://music.163.com/#/song?id=287398"
-    },
-    {
       "id": 2741144144,
       "title": "99",
       "artist": "TizzyT",
@@ -95,13 +86,22 @@
       "link": "https://music.163.com/#/song?id=2741144144"
     },
     {
-      "id": 2755710644,
-      "title": "左转灯 (1000 Times +1)",
-      "artist": "派伟俊 / mac ova seas",
-      "album": "左转灯 (1000 Times +1)",
-      "jacket": "https://p2.music.126.net/ODlrxB8b_86bDZTuCXGK1w==/109951172153456358.jpg",
-      "audioUrl": "https://music.163.com/song/media/outer/url?id=2755710644.mp3",
-      "link": "https://music.163.com/#/song?id=2755710644"
+      "id": 287398,
+      "title": "我不难过",
+      "artist": "孙燕姿",
+      "album": "未完成",
+      "jacket": "https://p2.music.126.net/Pzxy6py26NgNmhJjYMf2RQ==/109951169724216323.jpg",
+      "audioUrl": "https://music.163.com/song/media/outer/url?id=287398.mp3",
+      "link": "https://music.163.com/#/song?id=287398"
+    },
+    {
+      "id": 21233912,
+      "title": "All I Want for Christmas Is You",
+      "artist": "Mariah Carey",
+      "album": "Merry Christmas",
+      "jacket": "https://p2.music.126.net/SreLAQJFAWQEYJ9punGJgg==/109951167487739676.jpg",
+      "audioUrl": "https://music.163.com/song/media/outer/url?id=21233912.mp3",
+      "link": "https://music.163.com/#/song?id=21233912"
     }
   ]
 }
